@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="DocumentProcessor.Core/DocumentProcessor.Core.csproj" />
+    <Project Path="DocumentProcessorApp/DocumentProcessor.App.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="DocumentProcessor.Tests/DocumentProcessor.Tests.csproj" />
+  </Folder>
+</Solution>
